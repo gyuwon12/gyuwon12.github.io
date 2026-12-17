@@ -383,11 +383,8 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-my-paper-do-vision-language-models-understand-visual-persuasiveness-has-been-accepted-to-the-neurips-2025-workshop-on-vlm4rwd-see-you-mexico-city",
-          title: 'My paper “Do Vision-Language Models Understand Visual Persuasiveness?” has been accepted to the...',
-          description: "",
-          section: "News",},{id: "news-excited-to-share-that-i-have-been-accepted-into-the-master-s-program-at-postech-graduate-school-of-artificial-intelligence-gsai-starting-in-spring-2026-i-ll-be-joining-the-language-amp-amp-intellignec-lab-under-postech-nlp-group-advised-by-prof-hyounghun-kim",
-          title: 'Excited to share that I have been accepted into the Master’s program at...',
+            },},{id: "news-excited-to-share-that-our-paper-do-vision-language-models-understand-visual-persuasiveness-a-diagnosis-via-visual-persuasive-factors-has-been-accepted-to-findings-of-emnlp-2026-see-you-in-budapest",
+          title: 'Excited to share that our paper “Do Vision-Language Models Understand Visual Persuasiveness? A...',
           description: "",
           section: "News",},{id: "news-my-paper-coral-synthesis-learner-relative-calibration-of-data-complexity-composition-for-improving-vlm-generalization-has-been-accepted-to-iclr-2027-see-you-in-san-francisco",
           title: 'My paper “CoRAL Synthesis: Learner-Relative Calibration of Data Complexity Composition for Improving VLM...',
