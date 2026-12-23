@@ -16,14 +16,15 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 ---
-<a href="mailto:gyuwonpark@postech.ac.kr">[E-mail]</a> <a href="https://github.com/gyuwon12">[Github]</a> <a href="https://drive.google.com/file/d/16iNgI_r6tQnY7OxSfCtS2_vFoOtENsqU/view?usp=sharing" target="_blank">[CV]</a>
+<a href="mailto:gyuwonpark@postech.ac.kr">[E-mail]</a> <a href="https://github.com/gyuwon12">[GitHub]</a> <a href="https://drive.google.com/file/d/16iNgI_r6tQnY7OxSfCtS2_vFoOtENsqU/view?usp=sharing" target="_blank">[CV]</a>
 
+I'm an M.S. student at [POSTECH](https://www.postech.ac.kr/), advised by [Hyounghun Kim](https://hyounghk.github.io). I'm a member of the [Language & Intelligence Lab (LIL)](https://sites.google.com/view/language-intelligence-lab) and the [POSTECH NLP Group](https://nlp.postech.ac.kr/).
 
-Hello, I'm Gyuwon Park, a master student at Pohang University of Science and Technology (POSTECH), advised by [Hyounghun Kim](https://hyounghk.github.io).
+My research focuses on **data-centric approaches to improving the reasoning and generalization capabilities of foundation models**. I'm particularly interested in understanding what makes training data effective and leveraging these insights to develop more capable and data-efficient AI systems.
 
-During my undergraduate years (at UNIST), I have mainly worked on projects and research related to `Language Modeling (LM)`. Through these experiences, I have come to believe in the **practical power of LMs** to address diverse real-world problems. Participating in both academic research and product development, I have witnessed how language models can transform the way we understand and solve complex tasks.
+- `Synthetic Data Generation with LMs`: How can we leverage LMs to systematically generate synthetic data that improves generalization?
+- `Data Curation`: How do we define good data? How can we characterize, select, and compose data?
 
-Beyond technical contributions, I pursue a broader vision: tackling societal and human-centered challenges with AI. I am particularly interested in making AI systems more **human-like** in terms of perception and reasoning, and in addressing the challenges that arise from the **complexity of multi-cross modality**. My goal is to explore how LMs—and AI more generally—can evolve into systems that align more closely with human values, understanding, and creativity.
-
+Previously, I completed my undergraduate studies at [UNIST](https://www.unist.ac.kr/), where I worked on language modeling through academic research and product development.
 
 ---
