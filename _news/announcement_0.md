@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I'm on being selected for the 2026 BK21 Outstanding Research Paper Award (Postech GSAI)!
+I'm on being selected for the **2026 BK21 Outstanding Research Paper Award (Postech GSAI)**!
